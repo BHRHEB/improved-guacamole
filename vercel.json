@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "rewrites": [
+    {
+      "source": "/:path*",
+      "destination": "https://ammar-whtsap-bot-49.impossible-world.xyz/:path*"
+    }
+  ]
+}
